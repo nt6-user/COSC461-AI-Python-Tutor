@@ -1,7 +1,16 @@
-from tutor import ask_tutor
+
+from tutor import (
+    explain_concept,
+    generate_example,
+    debug_code,
+    create_exercise,
+    provide_feedback
+)
+
+from intent import detect_intent
+
 
 def main():
-
     print("================================")
     print("       PYTHON TUTOR AI")
     print("================================")
@@ -12,12 +21,34 @@ def main():
         question = input("\nYou: ")
 
         if question.lower() == "exit":
-            print("Goodbye!")
+            print("Thanks for using Python Tutor AI!")
             break
 
-        response = ask_tutor(question)
+        # Detect what kind of help the student needs
+        intent = detect_intent(question)
 
-        print("\nTutor:")
+        print(f"\nDetected intent: {intent}")
+
+        # Select the appropriate tutoring function
+        if intent == "concept":
+            response = explain_concept(question)
+
+        elif intent == "example":
+            response = generate_example(question)
+
+        elif intent == "debug":
+            response = debug_code(question)
+
+        elif intent == "exercise":
+            response = create_exercise(question)
+
+        elif intent == "feedback":
+            response = provide_feedback(question)
+
+        print("\n========== TUTOR RESPONSE ==========")
         print(response)
+        print("====================================")
 
-main()
+
+if __name__ == "__main__":
+    main()

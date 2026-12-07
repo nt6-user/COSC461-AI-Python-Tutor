@@ -1,3 +1,4 @@
+
 import ollama
 import prompts
 
@@ -16,6 +17,22 @@ def ask_tutor(question, prompt):
             }
         ]
     )
+
+    # Collect token usage information
+    token_usage = {
+        "prompt_tokens": response.get("prompt_eval_count", 0),
+        "response_tokens": response.get("eval_count", 0)
+    }
+
+    print("\n========== TOKEN USAGE ==========")
+    print(f"Prompt tokens: {token_usage['prompt_tokens']}")
+    print(f"Response tokens: {token_usage['response_tokens']}")
+    print(
+        f"Total tokens: "
+        f"{token_usage['prompt_tokens'] + token_usage['response_tokens']}"
+    )
+    print("API cost: $0.00 (local model!!!   (:D) )")
+    print("=================================")
 
     return response["message"]["content"]
 
