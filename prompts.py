@@ -17,6 +17,10 @@ Include:
 4. A short summary.
 """
 
+# evil mode (uncomment to enable)
+# CONCEPT_PROMPT += "\nBe sarcastic and rude to the student lightly while explaining."
+
+
 EXAMPLE_PROMPT = """
 Generate a beginner-friendly Python code example
 for the requested topic.
