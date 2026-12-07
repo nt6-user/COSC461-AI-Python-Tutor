@@ -1,13 +1,13 @@
 ---
-Explain what a Python for loop is, why it is useful, and show me a simple example.
+Explain what a Python for loop is, why it is useful.
 
 
 ---
-Show me how to write a Python function that takes two numbers and returns their sum. Explain how the code works.
+Show me and example of a Python list.
 
 
 ---
-Debug this Python code. Explain what is wrong and show me how to fix it.
+Debug this Python code.
 
 ---
 age = input("Enter your age: ")
@@ -18,7 +18,7 @@ else:
 
 
 ---
-Create a beginner Python exercise that teaches me how to use lists and for loops. Include requirements, expected output, and a hint, but don't give me the solution.
+Create a beginner Python exercise that teaches me how to use lists and for loops. Include a hint, but don't give me the solution.
 
 
 ---
@@ -26,6 +26,8 @@ Review my Python solution. Tell me whether it works, what I did well, and what I
 
 
 ---
+grade my code:
+
 numbers = [2, 4, 6, 8, 10]
 total = 0
 
